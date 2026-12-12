@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iron City Bike Share – Station Status</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 16px; color: #1f2933; }
+    table { width: 100%; border-collapse: collapse; margin-top: 16px; }
+    th, td { text-align: left; padding: 8px; border-bottom: 1px solid #d9e2ec; }
+    .ok { color: #1b7f3b; font-weight: bold; }
+    .low { color: #b7791f; font-weight: bold; }
+    .closed { color: #c53030; font-weight: bold; }
+    footer { margin-top: 24px; font-size: 0.9em; color: #52606d; }
+  </style>
+</head>
+<body>
+  <h1>Iron City Bike Share</h1>
+  <p>Station status for Birmingham, Alabama. Updated 12 December 2026, 9:00 AM CST.</p>
+  <table>
+    <tr><th>Station</th><th>Neighborhood</th><th>Bikes</th><th>Status</th></tr>
+    <tr><td>#03 Railroad Park</td><td>Downtown</td><td>11</td><td class="ok">Open</td></tr>
+    <tr><td>#07 Five Points South</td><td>Southside</td><td>2</td><td class="low">Low bikes</td></tr>
+    <tr><td>#11 Sloss Furnaces</td><td>Downtown East</td><td>8</td><td class="ok">Open</td></tr>
+    <tr><td>#14 UAB Campus Green</td><td>Southside</td><td>0</td><td class="ok">Open</td></tr>
+    <tr><td>#19 Avondale Park</td><td>Avondale</td><td>6</td><td class="ok">Open</td></tr>
+  </table>
+  <footer>Report a wrong status: open an issue in this repository.</footer>
+</body>
+</html>
